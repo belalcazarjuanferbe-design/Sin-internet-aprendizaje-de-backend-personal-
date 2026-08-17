@@ -1,0 +1,163 @@
+body{
+    margin: 0;
+    background-color: rgb(95, 95, 95);
+}
+
+.contenedorIniciarSesion{
+    display: grid;
+    grid-template-rows: 10vh 1fr;
+    gap: 30px;
+}
+
+.titulo{
+    font-family: cursive;
+    font-size: 1.8rem;
+}
+
+.barraSuperior{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 20px;
+    background-color: white;
+    border: 3px solid black;
+    border-top: 0;
+    border-left: 0;
+    border-right: 0;
+    border-radius: 0px 0px 4px 4px;
+}
+
+.contenedorInicio{
+    display: flex;
+    flex-direction: column;
+    height: 78vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedorFormulario{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 5px;
+    width: 90%;
+    max-width: 350px;
+}
+
+.botonesResgistrarseIniciar{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.btnIniciar{
+    width: 100%;
+    height: 30px;
+    border: 2px solid black;
+    border-radius: 0px 10px 10px 10px;
+    font-size: 1rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    transition: transform 0.2s ease;
+}
+
+.btnIniciar:hover{
+    transform: scale(1.1);
+    background-color: gray;
+}
+
+.btnIniciar:active{
+    transform: scale(1);
+    background-color: rgb(54, 54, 54);
+}
+
+.indicador{
+    font-size: 1rem;
+    border: 2px solid black;
+    border-radius: 0px 20px 20px 20px;
+    padding: 5px;
+}
+
+.inicarSesion{
+    display: flex;
+    flex-direction: column;
+}
+
+.inicarSesion.off{
+    display: none;
+}
+
+.subtitulo{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    margin: 40px 0px 0px 0px;
+    font-size: 1.5rem;
+}
+
+.subtitulo2{
+    margin: 20px 0px 0px 0px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1rem;
+}
+
+.inputInicio{
+    margin: 10px 0px 0px 0px;
+    width: 96%;
+    height: 20px;
+    border: 2px solid black;
+    border-radius: 0px 10px 10px 10px;
+    padding: 3px 3px 3px 6px;
+    font-size: 1rem;
+}
+
+.btnIniciarSesion{
+    margin: 20px 0px 0px 0px;
+    border: 2px solid black;
+    border-radius: 0px 10px 10px 10px;
+    height: 30px;
+    width: 100%;
+    font-size: 1rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    transition: transform 0.2s ease;
+}
+
+.btnIniciarSesion:hover{
+    transform: scale(1.1);
+    background-color: gray;
+}
+
+.btnIniciarSesion:active{
+    transform: scale(1);
+    background-color: rgb(48, 48, 48);
+}
+
+.registrar{
+    display: flex;
+    flex-direction: column;
+}
+
+.registrar.off{
+    display: none;
+}
+
+.btnVerContraseña {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+    padding: 5px;
+    width: 15%;
+    height: 30px;
+    margin: 5px 85%;
+    background-color: gray;
+    border: 2px solid black;
+    border-radius: 0px 10px 10px 10px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.btnVerContraseña:hover {
+    transform: scale(1.1);
+    background-color: rgb(204, 204, 204);
+}

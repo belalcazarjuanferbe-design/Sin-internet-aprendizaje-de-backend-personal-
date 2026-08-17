@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>serviTech</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contenedorIniciarSesion">
+        <header class="barraSuperior">
+            <h1 class="titulo">SERVITECH</h1>
+            <h2 class="indicador">Iniciar Sesión</h2>
+        </header>
+        <main class="contenedorInicio">
+            <div class="contenedorFormulario">
+                <div class="botonesResgistrarseIniciar">
+                    <button class="btnIniciar" data-inicio=".inicarSesion">Iniciar Sesión</button>
+                    <button class="btnIniciar" data-inicio=".registrar">Registrarse</button>
+                </div>
+                <div class="inicarSesion">
+                    <h2 class="subtitulo">Iniciar sesión</h2>
+                    <h3 class="subtitulo2">Correo:</h3>
+                    <input type="email" class="inputInicio" id="InicioSeccionCorreo" placeholder="Gmail">
+                    <h3 class="subtitulo2">Contraseña:</h3>
+                    <input type="password" class="inputInicio" id="inputPassword" placeholder="Contraseña">
+                    <button class="btnVerContraseña">👁️</button>
+                    <button class="btnIniciarSesion" id="btnIniciarSesion">Iniciar sesión</button>
+                </div>
+                <div class="registrar off">
+                    <h2 class="subtitulo">Registrarse</h2>
+                    <h3 class="subtitulo2">Correo:</h3>
+                    <input type="email" class="inputInicio" id="inputCorreo" placeholder="Gmail">
+                    <h3 class="subtitulo2">Nombre:</h3>
+                    <input type="text" class="inputInicio" id="inputNombre" placeholder="Nombre">
+                    <h3 class="subtitulo2">Contraseña:</h3>
+                    <input type="password" class="inputInicio" id="inputPassword1" placeholder="Contraseña">
+                    <h3 class="subtitulo2">Confirmar contraseña:</h3>
+                    <input type="password" class="inputInicio" id="inputPassword2" placeholder="Contraseña">
+                    <button class="btnVerContraseña" id="btnVerResgistro">👁️</button>
+                    <button class="btnIniciarSesion" id="btnRegistrar">Registrarse</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="code.js"></script>
+</body>
+</html>
